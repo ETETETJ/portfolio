@@ -164,6 +164,17 @@
                     .animation-detail-page .animation-scenes-details { translate: calc(-3vw / 1.15) 0; }
                     .winwing-detail-page .winwing-project-tags { white-space: nowrap; width: max-content; }
                 `;
+                if (welcome.body.classList.contains('amulet-detail-page')) {
+                    welcome.body.classList.add('amulet-mobile-layout');
+                    titleStyle.textContent += `
+                        .amulet-mobile-layout .amulet-title-description {
+                            width: 55vw; white-space: normal; font-size: 2vw; line-height: 1.35;
+                        }
+                        .amulet-mobile-layout .amulet-project-tags {
+                            width: 55vw; white-space: normal; line-height: 1.35;
+                        }
+                    `;
+                }
                 welcome.head.append(titleStyle);
                 if (welcome.body.classList.contains('root-detail-page')) {
                     const description = welcome.querySelector('.root-description');
@@ -458,7 +469,7 @@
                 'root.html': [1.04, 0.17], 'mei.html': [1.04, 0.50],
                 '2d.html': [1.04, 0.77], 'ca.html': [1.50, 0.33],
                 'earthbound.html': [1.50, 0.91], 'withoutconsent.html': [1.50, 0.60],
-                'neworgan.html': [1.90, 0.17]
+                'neworgan.html': [1.90, 0.17], 'amulet.html': [1.90, 0.50]
             };
             let drag = null;
             let suppressClick = null;

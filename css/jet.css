@@ -533,12 +533,14 @@ a {
 
 @media (min-width: 768px) {
     .main-nav .nav-graphics {
-        translate: calc(0.2vw / 0.94) 0;
+        translate: calc(0.3vw / 0.94) 0;
     }
     .main-nav .nav-video,
-    .main-nav .nav-electronics,
-    .main-nav .nav-3d {
+    .main-nav .nav-electronics {
         translate: calc(-0.2vw / 0.94) 0;
+    }
+    .main-nav .nav-3d {
+        translate: calc(-0.3vw / 0.94) 0;
     }
 }
 
@@ -722,6 +724,12 @@ a {
     top: calc(33.333333% + 10.546875vw);
     left: calc(33.333333% + 45.2vw + 29.26vw + 22.43vw + 23.59vw + 29.91vw + 26.91vw + 3vw + 27.39vw + 24.38897vw + 3vw + 24.38897vw + 3vw + 24.38897vw + 3vw + 24.38897vw + 3vw + 25.26vw + 3vw);
     width: 25.26vw;
+}
+
+.project-card-amulet {
+    top: calc(33.333333% + 10.546875vw);
+    left: calc(33.333333% + 45.2vw + 29.26vw + 22.43vw + 23.59vw + 29.91vw + 26.91vw + 3vw + 27.39vw + 24.38897vw + 3vw + 24.38897vw + 3vw + 24.38897vw + 3vw + 24.38897vw + 3vw + 25.26vw + 3vw + 25.26vw + 3vw);
+    width: 16.2210vw;
 }
 
 .project-card img {
@@ -3046,6 +3054,80 @@ a {
     display: block;
     width: 10vw;
     margin-top: 0.7vw;
+}
+
+.amulet-detail-page .flowers-back-link {
+    margin-top: 2.7vw;
+}
+
+.amulet-html {
+    height: auto;
+    min-height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.amulet-detail-page {
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+}
+
+.amulet-detail-page .amulet-project-video {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: block;
+    width: 65vw;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    border: 0;
+    margin: 0;
+}
+
+.amulet-detail-page .amulet-gallery {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1vw;
+    width: 65vw;
+}
+
+.amulet-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.amulet-detail-page .flowers-page-title {
+    top: 0.7722vw;
+    font-size: 4vw;
+}
+
+.amulet-title-description {
+    position: absolute;
+    top: calc(100% + 0.5vw);
+    left: 0;
+    font-family: inherit;
+    font-weight: inherit;
+    font-size: 1vw;
+    line-height: 1.2;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.amulet-detail-page .amulet-project-tags {
+    position: absolute;
+    top: calc(100% + 3.4vw);
+    left: 0;
+    font-family: Sono, monospace;
+    font-weight: 300;
+    font-size: 1vw;
+    text-align: left;
+    white-space: nowrap;
 }
 
 .flowers-back-link img {

@@ -1,5 +1,9 @@
 const canvasWindow = document.querySelector(".canvas-window");
 const canvas = document.querySelector(".art-canvas");
+const amuletTemplate = document.querySelector("#amulet-project-template");
+if (amuletTemplate) {
+    canvas.append(amuletTemplate.content.cloneNode(true));
+}
 const projectCards = [...document.querySelectorAll(".project-card")];
 let canvasExtentWidth = canvas.offsetWidth;
 
@@ -303,7 +307,8 @@ document.querySelector(".nav-electronics").addEventListener("click", (event) => 
     event.preventDefault();
     setProjectFilter("electronics", new Set([
         document.querySelector(".project-card-root"),
-        document.querySelector(".project-card-withoutconsent")
+        document.querySelector(".project-card-withoutconsent"),
+        ...document.querySelectorAll(".project-card-amulet")
     ]));
 });
 
@@ -331,7 +336,8 @@ document.querySelector(".nav-concept").addEventListener("click", (event) => {
     setProjectFilter("concept", new Set([
         document.querySelector(".project-card-mei"),
         document.querySelector(".project-card-seedan"),
-        document.querySelector(".project-card-neworgan")
+        document.querySelector(".project-card-neworgan"),
+        ...document.querySelectorAll(".project-card-amulet")
     ]));
 });
 
